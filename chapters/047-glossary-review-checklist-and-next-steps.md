@@ -37,6 +37,11 @@ Challenge: Explain a safe React Icons workflow to a new teammate in four steps.
 
 Answer: Find the symbol in the official catalog and check its set/license. Import the exact named component and render it in JSX. Style it through the application’s tokens and label its surrounding control accessibly. Test the real production build and update behavior from current official docs.
 
+## Key takeaway
+
+React Icons works best when icons are imported intentionally, styled consistently, labeled accessibly, and checked against the license of the source set.
+
 ## Next steps
 
 Complete the navigation, toolbar, and dashboard projects. Revisit the official React Icons documentation when package exports or upstream icon sets change. Review icon licenses and accessibility in each real project.
+
