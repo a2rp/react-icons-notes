@@ -29,3 +29,7 @@ Answer: Identify which icons are actually used; standardize packs where design p
 ## Key takeaway
 
 Use explicit imports and real bundle measurements instead of assumptions.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons package](https://www.npmjs.com/package/react-icons); [Vite build guide](https://vite.dev/guide/build.html)

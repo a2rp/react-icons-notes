@@ -45,3 +45,7 @@ React Icons works best when icons are imported intentionally, styled consistentl
 
 Complete the navigation, toolbar, and dashboard projects. Revisit the official React Icons documentation when package exports or upstream icon sets change. Review icon licenses and accessibility in each real project.
 
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [Next.js Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components)

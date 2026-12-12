@@ -40,3 +40,7 @@ Answer: Give the anchor a meaningful accessible name, style hover and focus-visi
 ## Key takeaway
 
 Make interaction feedback available to pointer, keyboard, and touch users.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

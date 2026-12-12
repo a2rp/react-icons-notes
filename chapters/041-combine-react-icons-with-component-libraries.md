@@ -34,3 +34,7 @@ Answer: Use the library’s button component, give it a specific accessible name
 ## Key takeaway
 
 Compose icons inside semantic controls and avoid duplicate style systems.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

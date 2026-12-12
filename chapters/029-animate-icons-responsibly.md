@@ -40,3 +40,7 @@ Answer: Trigger the transition only after confirmed success, keep the â€œSavedâ€
 ## Key takeaway
 
 Use motion sparingly, connect it to real state, and honor reduced-motion preferences.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

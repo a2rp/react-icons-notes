@@ -32,3 +32,7 @@ Answer: Use a bounded responsive size such as clamp with sensible rem minimum an
 ## Key takeaway
 
 Make icon sizing predictable and verify it in real responsive layouts.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

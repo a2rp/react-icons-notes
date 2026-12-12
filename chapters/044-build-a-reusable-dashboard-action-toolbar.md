@@ -44,3 +44,7 @@ Answer: Pass a disabled state to the button, preserve its accessible name, provi
 ## Key takeaway
 
 Build reusable controls around semantic actions and implement any ARIA interaction pattern completely.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React accessibility](https://react.dev/learn)

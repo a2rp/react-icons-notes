@@ -27,3 +27,7 @@ Answer: Check the brand’s approved light/dark asset variants and contrast guid
 ## Key takeaway
 
 Treat brand icons as marks with their own official usage rules.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons repository](https://github.com/react-icons/react-icons); [Simple Icons](https://simpleicons.org/)

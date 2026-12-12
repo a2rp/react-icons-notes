@@ -35,3 +35,7 @@ Answer: Render the component, query the button by its accessible name such as â€
 ## Key takeaway
 
 Test accessible behavior and application outcomes, not incidental SVG markup.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

@@ -35,3 +35,7 @@ Answer: Inspect computed color and background; adjust the dark theme’s muted t
 ## Key takeaway
 
 Treat icons as part of the color system and test every interactive state in every theme.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

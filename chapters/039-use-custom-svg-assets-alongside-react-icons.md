@@ -31,3 +31,7 @@ Answer: Give the link an accessible name such as “Acme home”. If the image i
 ## Key takeaway
 
 Use custom SVGs when they fit, but follow the framework’s loader and accessibility rules.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [SVG specification overview](https://developer.mozilla.org/docs/Web/SVG); [React DOM common props](https://react.dev/reference/react-dom/components/common)

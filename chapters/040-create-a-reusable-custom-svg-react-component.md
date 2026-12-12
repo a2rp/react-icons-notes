@@ -43,3 +43,7 @@ Answer: Type and forward className to the SVG; keep title or aria-hidden behavio
 ## Key takeaway
 
 A reusable custom SVG component should expose a small API, preserve semantics, and use trusted markup.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [SVG specification overview](https://developer.mozilla.org/docs/Web/SVG); [React DOM common props](https://react.dev/reference/react-dom/components/common)

@@ -43,3 +43,7 @@ Answer: Extend ActionProps with className?: string, pass it to the button or ico
 ## Key takeaway
 
 Use the icon component type for component props and confirm exported types in your installed version.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons repository](https://github.com/react-icons/react-icons); [React TypeScript guide](https://react.dev/learn/typescript)

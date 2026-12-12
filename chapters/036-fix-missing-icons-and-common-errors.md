@@ -37,3 +37,7 @@ Answer: Ensure the build scans that file and that the class appears as a complet
 ## Key takeaway
 
 Separate import-resolution problems from rendering and CSS problems, then inspect evidence.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

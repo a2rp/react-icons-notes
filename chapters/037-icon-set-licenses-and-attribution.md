@@ -34,3 +34,7 @@ Answer: Record icon name, React Icons set/path, upstream project URL, license na
 ## Key takeaway
 
 Check the original icon set’s license and preserve the required notices before distributing an app.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons repository](https://github.com/react-icons/react-icons); [Simple Icons](https://simpleicons.org/)

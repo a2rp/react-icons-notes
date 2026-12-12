@@ -33,3 +33,7 @@ Answer: Check whether server and client begin with different theme values; use t
 ## Key takeaway
 
 Render static icons deterministically and follow framework-specific server/client boundaries.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [Next.js Server and Client Components](https://nextjs.org/docs/app/getting-started/server-and-client-components)

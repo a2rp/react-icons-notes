@@ -43,3 +43,7 @@ Answer: Use a semantic heading and text such as “Only 3 items remain”; add a
 ## Key takeaway
 
 A successful icon dashboard is consistent, responsive, accessible, tested, and license-aware.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)

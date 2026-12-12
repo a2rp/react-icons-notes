@@ -52,3 +52,7 @@ Answer: Import a help icon from the selected pack, add a stable link entry, rend
 ## Key takeaway
 
 Use semantic links and visible labels; icons reinforce navigation but do not replace it.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React accessibility](https://react.dev/learn)

@@ -40,3 +40,7 @@ Answer: Render a visible message such as “Enter your email address”, give it
 ## Key takeaway
 
 Labels and messages explain the form; icons only reinforce those instructions.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React accessibility](https://react.dev/learn)

@@ -33,3 +33,7 @@ Answer: Search all references; identify the current glyph and source; create a r
 ## Key takeaway
 
 Migrate incrementally and preserve behavior, not just pixels.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [SVG specification overview](https://developer.mozilla.org/docs/Web/SVG); [React DOM common props](https://react.dev/reference/react-dom/components/common)

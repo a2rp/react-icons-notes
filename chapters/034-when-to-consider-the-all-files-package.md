@@ -31,3 +31,7 @@ Answer: Probably not. There is no measured problem to solve, while migration add
 ## Key takeaway
 
 Choose an alternate packaging strategy only for a verified need and current supported package.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons package](https://www.npmjs.com/package/react-icons); [Vite build guide](https://vite.dev/guide/build.html)

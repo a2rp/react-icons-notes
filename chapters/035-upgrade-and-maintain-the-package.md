@@ -31,3 +31,7 @@ Answer: Check the release notes and catalog; find a supported replacement in the
 ## Key takeaway
 
 Treat package updates as small, tested changes rather than blind installs.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React documentation](https://react.dev/learn)
