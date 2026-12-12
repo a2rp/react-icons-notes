@@ -48,3 +48,7 @@ Answer: A magnifying glass can clarify a search action; a cart icon can help ide
 ## Key takeaway
 
 Import icons as components, keep them meaningful, and learn the icon set and accessibility rules as you go.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

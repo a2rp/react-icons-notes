@@ -45,3 +45,7 @@ Answer: Confirm the dependency is installed in the correct project and confirm t
 ## Key takeaway
 
 Install the dependency in the React project, commit the lockfile, and verify the exact import.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

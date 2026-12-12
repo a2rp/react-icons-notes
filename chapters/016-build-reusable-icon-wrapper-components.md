@@ -37,3 +37,7 @@ Answer: Accept Icon, href, and children; render an anchor with the SVG marked de
 ## Key takeaway
 
 Reuse repeated rules, but keep each icon’s meaning and parent behavior clear.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

@@ -45,3 +45,7 @@ Check that both exports exist in your installed version.
 ## Key takeaway
 
 The icon component name and icon-set subpath must match the installed package’s exports.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

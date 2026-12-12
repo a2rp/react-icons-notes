@@ -47,3 +47,7 @@ Answer: Import a heart component from a documented pack, render it inside the bu
 ## Key takeaway
 
 Vite uses ordinary package imports; diagnose installation, path, and CSS separately.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

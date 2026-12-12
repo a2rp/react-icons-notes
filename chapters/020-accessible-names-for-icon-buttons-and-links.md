@@ -41,3 +41,7 @@ Include the item name when several identical remove buttons appear.
 ## Key takeaway
 
 Give the interactive element an action-focused name that makes sense out of context.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C WAI accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React docs](https://react.dev/learn)

@@ -41,3 +41,7 @@ The label provides the accessible name; the icon is decorative.
 ## Key takeaway
 
 Render the imported component in JSX and provide meaning through the surrounding interface.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

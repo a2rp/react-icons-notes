@@ -37,3 +37,7 @@ Answer: Add a button class for layout/padding, an icon class for fixed dimension
 ## Key takeaway
 
 Use the styling system your app already has and keep the control’s hit area on the control itself.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

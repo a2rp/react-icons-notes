@@ -39,3 +39,7 @@ Answer: Render the 20px icon inside a button with a larger minimum width and hei
 ## Key takeaway
 
 The interactive target and focus state belong to the button or link, not just the icon.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C WAI accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React docs](https://react.dev/learn)

@@ -52,3 +52,7 @@ Answer:
 ## Key takeaway
 
 Start from a working React project and understand its package manager before adding the icon dependency.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

@@ -34,3 +34,7 @@ Answer: Choose a coherent general-purpose pack for home and delete; use an offic
 ## Key takeaway
 
 Choose a pack for visual consistency and licensing, then verify its exact import path.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

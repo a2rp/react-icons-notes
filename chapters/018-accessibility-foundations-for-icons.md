@@ -29,3 +29,7 @@ Answer: The icon has weak contrast and unclear meaning. Add explanatory text or 
 ## Key takeaway
 
 Choose decorative or meaningful behavior deliberately, and audit the entire control.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C WAI accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React docs](https://react.dev/learn)

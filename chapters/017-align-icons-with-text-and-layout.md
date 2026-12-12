@@ -39,3 +39,7 @@ Answer: Use inline-flex with align-items: flex-start or a deliberate center alig
 ## Key takeaway
 
 Use layout rules and test real text lengths instead of nudging each SVG by eye.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

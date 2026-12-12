@@ -39,3 +39,7 @@ Answer: Define color tokens in one theme scope; create semantic classes such as 
 ## Key takeaway
 
 Theme with semantic CSS variables so icons remain consistent when the design changes.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

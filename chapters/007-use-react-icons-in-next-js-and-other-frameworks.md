@@ -39,3 +39,7 @@ Answer: Keep the static icon in a server-rendered component if supported. Put th
 ## Key takeaway
 
 React Icons renders React components, while each framework decides where those components may run.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

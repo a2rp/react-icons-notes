@@ -36,3 +36,7 @@ Answer: Set the React state to error in the catch path, render a warning icon wi
 ## Key takeaway
 
 Icons can visualize state, but application state and clear text must define its meaning.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

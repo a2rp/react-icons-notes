@@ -47,3 +47,7 @@ Add toolbar-icon as className only to the intended components.
 ## Key takeaway
 
 Attach deliberate classes and scope them to the component that owns the visual rule.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

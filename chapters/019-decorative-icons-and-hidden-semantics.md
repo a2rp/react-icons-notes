@@ -34,3 +34,7 @@ Answer: Hide the icon from the accessibility tree because the visible text names
 ## Key takeaway
 
 Hide only redundant decoration; never hide the only source of important information.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

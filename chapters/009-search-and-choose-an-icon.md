@@ -34,3 +34,7 @@ Answer: Use a catalog search for archive or box/archive; choose a symbol that vi
 ## Key takeaway
 
 Search by user intent and test the icon where it will actually be seen.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

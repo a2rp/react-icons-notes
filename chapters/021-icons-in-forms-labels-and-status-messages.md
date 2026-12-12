@@ -34,3 +34,7 @@ Answer: Keep a visible Password label, set the input’s invalid state when vali
 ## Key takeaway
 
 Icons reinforce form feedback; labels and messages carry the actual instruction.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [W3C WAI accessible names](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/); [React docs](https://react.dev/learn)

@@ -40,3 +40,7 @@ Answer: The import resolves an exported icon component; React renders it in JSX;
 ## Key takeaway
 
 Choose the correct icon set, import a component, and render it as JSX.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

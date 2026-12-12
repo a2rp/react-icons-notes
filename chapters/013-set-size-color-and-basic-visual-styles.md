@@ -42,3 +42,7 @@ Answer: Set the parent’s font size, use 1em for width/height or the size prop,
 ## Key takeaway
 
 Choose size and color consistently, and never rely on appearance alone to communicate meaning.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

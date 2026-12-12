@@ -36,3 +36,7 @@ For a design system, prefer a CSS class or token instead of repeating a raw colo
 ## Key takeaway
 
 Props are convenient, but inspect the current API and prefer consistent design-system styles.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

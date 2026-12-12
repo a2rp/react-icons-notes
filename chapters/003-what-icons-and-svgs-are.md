@@ -38,3 +38,7 @@ Answer: Render a check icon next to the visible word “Saved”. Mark the icon 
 ## Key takeaway
 
 SVG provides scalable drawings; the surrounding React interface supplies behavior, meaning, and accessibility.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)

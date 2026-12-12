@@ -40,3 +40,7 @@ Answer: Add an item with a stable ID, a label such as “Alerts”, a trusted im
 ## Key takeaway
 
 Use stable data IDs and trusted component references when rendering icon lists.
+
+## References
+
+- [React Icons documentation](https://react-icons.github.io/react-icons/); [React Icons project](https://github.com/react-icons/react-icons); [React documentation](https://react.dev/learn)
